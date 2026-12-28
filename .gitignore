@@ -1,0 +1,29 @@
+# Build output
+dist/
+obj/
+bin/
+*.dll
+*.pdb
+*.user
+
+# Local reverse-engineering / tooling artifacts (not part of the mod)
+dump/
+disasm/
+interop/
+tools/
+plugin/
+tests/
+
+# Local configuration, logs, screenshots
+mod/**/refs.rsp
+installed-to-game.txt
+install_status.txt
+*.log
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vs/
+.vscode/
+.idea/

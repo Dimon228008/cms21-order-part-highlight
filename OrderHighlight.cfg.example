@@ -1,0 +1,13 @@
+[OrderHighlight]
+# Highlight order parts while the engine is on the engine stand.
+Enabled = true
+# Highlight color in hex (#RRGGBB).
+HighlightColor = "#00FFFF"
+# How often (seconds) to refresh highlights.
+RefreshInterval = 0.25
+# Write extra diagnostics to the MelonLoader log.
+VerboseLogging = false
+# Highlight only parts marked with a star in the order screen.
+OnlyMarkedParts = true
+# Show the mark/unmark all buttons on the order screen.
+ShowMarkAllButton = true
